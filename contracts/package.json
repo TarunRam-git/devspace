@@ -1,0 +1,18 @@
+{
+  "name": "dataset-marketplace-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Decentralized Dataset Marketplace",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:amoy": "npx hardhat run scripts/deploy.js --network amoy",
+    "verify": "npx hardhat verify --network amoy"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
